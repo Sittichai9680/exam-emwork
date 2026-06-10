@@ -1,0 +1,16 @@
+# OMC state
+.omc/
+
+# Claude session data
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
